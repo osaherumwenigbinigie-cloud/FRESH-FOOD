@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fresh Food · About Us</title>
+
+  <!-- Google Font: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- =========================================================
+     NAVIGATION BAR — slim, sticky, white
+     ========================================================= -->
+<nav class="navbar" id="navbar">
+  <div class="container nav-flex">
+
+    <!-- LEFT: logo + brand -->
+    <a href="index.html" class="nav-brand">
+      <i class="fas fa-utensils"></i>
+      <span>Fresh<em>Food</em></span>
+    </a>
+
+    <!-- CENTER: nav links -->
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html"   class="nav-link">Home</a></li>
+      <li><a href="about.html"   class="nav-link active">About</a></li>
+      <li><a href="menu.html"    class="nav-link">Menu</a></li>
+      <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+      <li><a href="team.html"    class="nav-link">Team</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+
+    <!-- RIGHT: icons -->
+    <div class="nav-icons">
+      <button aria-label="Search"><i class="fas fa-search"></i></button>
+      <button aria-label="Cart" id="cartBtn">
+        <i class="fas fa-shopping-bag"></i>
+        <span class="cart-badge" id="cartBadge">0</span>
+      </button>
+      <button aria-label="Profile" id="profileBtn"><i class="fas fa-user"></i></button>
+
+      <!-- hamburger for mobile -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- =========================================================
+     ABOUT SECTION
+     ========================================================= -->
+<section class="about" id="about">
+  <div class="container about-grid">
+
+    <!-- ============ LEFT: Circular image with gold ring ============ -->
+    <div class="about-visual">
+
+      <div class="about-ring"></div>
+
+      <div class="about-chip chip-leaf">
+        <i class="fas fa-leaf"></i>
+      </div>
+
+      <div class="about-chip chip-fresh">
+        <i class="fas fa-seedling"></i>
+        <span>100% Fresh</span>
+      </div>
+
+      <img
+        src="https://images.unsplash.com/photo-1546793665-c74683f339c1?w=800&q=80"
+        alt="Fresh healthy salad with grilled chicken and vegetables"
+        class="about-img"
+      >
+
+      <div class="about-badge">
+        <strong>15+</strong>
+        <span>Years of taste</span>
+      </div>
+    </div>
+
+    <!-- ============ RIGHT: Text content ============ -->
+    <div class="about-text">
+
+      <span class="eyebrow">
+        <i class="fas fa-seedling"></i>
+        About Us
+      </span>
+
+      <h2 class="about-heading">
+        Why <span class="accent">Choose</span> Us?
+      </h2>
+
+      <p class="about-lead">
+        We partner with local farmers, source only the freshest seasonal produce,
+        and craft every dish from scratch. From our kitchen to your table —
+        quality you can taste in every bite.
+      </p>
+
+      <ul class="about-list">
+        <li>
+          <span class="check"><i class="fas fa-check"></i></span>
+          <div>
+            <strong>100% Organic Ingredients</strong>
+            <p>Handpicked from trusted local farms every morning.</p>
+          </div>
+        </li>
+        <li>
+          <span class="check"><i class="fas fa-check"></i></span>
+          <div>
+            <strong>Chef-Crafted Recipes</strong>
+            <p>Signature dishes developed by award-winning chefs.</p>
+          </div>
+        </li>
+        <li>
+          <span class="check"><i class="fas fa-check"></i></span>
+          <div>
+            <strong>Fast &amp; Free Delivery</strong>
+            <p>Hot meals at your door in under 30 minutes.</p>
+          </div>
+        </li>
+      </ul>
+
+      <!-- Animated stats row -->
+      <div class="about-stats">
+        <div class="stat">
+          <strong class="counter" data-target="120">0</strong>
+          <span>Signature Dishes</span>
+        </div>
+        <div class="stat">
+          <strong class="counter" data-target="50">0</strong>
+          <span>Expert Chefs</span>
+        </div>
+        <div class="stat">
+          <strong class="counter" data-target="25">0</strong>
+          <span>K+ Happy Clients</span>
+        </div>
+      </div>
+
+      <a href="menu.html" class="btn-gold">
+        Learn More
+        <i class="fas fa-arrow-right"></i>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- Toast notification for cart -->
+<div class="toast" id="toast">
+  <i class="fas fa-check-circle"></i>
+  <span id="toastMsg">Added to cart</span>
+</div>
+
+<!-- Cart side panel -->
+<aside class="cart-panel" id="cartPanel">
+  <div class="cart-header">
+    <h3>Your Cart</h3>
+    <button id="closeCart"><i class="fas fa-times"></i></button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <p class="cart-empty">Your cart is empty.</p>
+  </div>
+  <div class="cart-footer">
+    <div class="cart-total">
+      <span>Total</span>
+      <strong id="cartTotal">$0.00</strong>
+    </div>
+    <button class="btn-gold btn-full" id="checkoutBtn">Checkout</button>
+  </div>
+</aside>
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<!-- =========================================================
+     SEARCH OVERLAY
+     ========================================================= -->
+<div class="search-overlay" id="searchOverlay">
+  <div class="search-box">
+    <div class="search-header">
+      <i class="fas fa-search"></i>
+      <input type="text" id="searchInput" placeholder="Search dishes, drinks, desserts…" autocomplete="off">
+      <button id="closeSearch" aria-label="Close search"><i class="fas fa-times"></i></button>
+    </div>
+
+    <div class="search-results" id="searchResults">
+      <p class="search-empty">Start typing to search our menu…</p>
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     CART PANEL
+     ========================================================= -->
+<aside class="cart-panel" id="cartPanel">
+  <div class="cart-header">
+    <h3>Your Cart</h3>
+    <button id="closeCart" aria-label="Close cart"><i class="fas fa-times"></i></button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <p class="cart-empty">Your cart is empty.</p>
+  </div>
+  <div class="cart-footer">
+    <div class="cart-total">
+      <span>Total</span>
+      <strong id="cartTotal">$0.00</strong>
+    </div>
+    <button class="btn-gold btn-full" id="checkoutBtn">
+      Checkout <i class="fas fa-arrow-right"></i>
+    </button>
+  </div>
+</aside>
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<!-- =========================================================
+     SEARCH OVERLAY
+     ========================================================= -->
+<div class="search-overlay" id="searchOverlay">
+  <div class="search-box">
+    <div class="search-header">
+      <i class="fas fa-search"></i>
+      <input type="text" id="searchInput" placeholder="Search dishes, drinks, desserts…" autocomplete="off">
+      <button id="closeSearch" aria-label="Close search"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="search-results" id="searchResults">
+      <p class="search-empty">Start typing to search our menu…</p>
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     PROFILE PANEL
+     ========================================================= -->
+<aside class="profile-panel" id="profilePanel">
+  <div class="profile-header">
+    <h3>My Account</h3>
+    <button id="closeProfile" aria-label="Close profile"><i class="fas fa-times"></i></button>
+  </div>
+
+  <div class="profile-body">
+
+    <!-- Sign-in view -->
+    <div id="profileSignedOut">
+      <div class="profile-avatar-empty"><i class="fas fa-user"></i></div>
+      <h4>Welcome to Fresh Food</h4>
+      <p>Sign in to save your favourites and track orders.</p>
+
+      <form class="profile-form" id="profileForm" novalidate>
+        <div class="form-group">
+          <label for="profileName">Full Name</label>
+          <input type="text" id="profileName" placeholder="John Doe" required>
+        </div>
+        <div class="form-group">
+          <label for="profileEmail">Email</label>
+          <input type="email" id="profileEmail" placeholder="john@example.com" required>
+        </div>
+        <button type="submit" class="btn-gold btn-full">
+          Sign In <i class="fas fa-arrow-right"></i>
+        </button>
+      </form>
+    </div>
+
+    <!-- Signed-in view -->
+    <div id="profileSignedIn" style="display:none;">
+      <div class="profile-avatar">
+        <img id="profileAvatar" src="https://api.dicebear.com/6.x/initials/svg?seed=User" alt="Avatar">
+      </div>
+      <h4 id="profileDisplayName">John Doe</h4>
+      <p id="profileDisplayEmail" class="profile-email">john@example.com</p>
+
+      <div class="profile-stats">
+        <div><strong id="profileOrders">0</strong><span>Orders</span></div>
+        <div><strong id="profileFavs">0</strong><span>Favourites</span></div>
+      </div>
+
+      <button class="btn-dark btn-full" id="profileSignOut">
+        <i class="fas fa-sign-out-alt"></i> Sign Out
+      </button>
+    </div>
+
+  </div>
+</aside>
+<div class="profile-overlay" id="profileOverlay"></div>
+<!-- Main script -->
+<script src="main.js"></script>
+</body>
+</html>

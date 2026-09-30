@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fresh Food · Gallery</title>
+
+  <!-- Google Font: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- =========================================================
+     NAVIGATION BAR
+     ========================================================= -->
+<nav class="navbar" id="navbar">
+  <div class="container nav-flex">
+
+    <!-- LEFT: brand -->
+    <a href="index.html" class="nav-brand">
+      <i class="fas fa-utensils"></i>
+      <span>Fresh<em>Food</em></span>
+    </a>
+
+    <!-- CENTER: nav links -->
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html"   class="nav-link">Home</a></li>
+      <li><a href="about.html"   class="nav-link">About</a></li>
+      <li><a href="menu.html"    class="nav-link">Menu</a></li>
+      <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+      <li><a href="team.html"    class="nav-link">Team</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+
+    <!-- RIGHT: icons -->
+    <div class="nav-icons">
+      <button aria-label="Search"><i class="fas fa-search"></i></button>
+      <button aria-label="Cart" id="cartBtn">
+        <i class="fas fa-shopping-bag"></i>
+        <span class="cart-badge" id="cartBadge">0</span>
+      </button>
+      <button aria-label="Profile" id="profileBtn"><i class="fas fa-user"></i></button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- =========================================================
+     FEATURED SECTION (top row of 4 mini cards)
+     ========================================================= -->
+<section class="featured">
+  <div class="container">
+
+    <div class="section-head">
+      <span class="eyebrow"><i class="fas fa-star"></i> Featured</span>
+      <h2>Chef's <span class="accent">Picks</span></h2>
+      <p>Signature dishes our guests keep coming back for.</p>
+    </div>
+
+    <div class="featured-grid">
+
+      <div class="mini-card">
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500&q=80" alt="Signature Burger">
+        <h4>Signature Burger</h4>
+        <p>Double patty, cheddar &amp; special sauce</p>
+        <div class="food-meta">
+          <span class="price">$13.90</span>
+          <span class="stars">★★★★★</span>
+        </div>
+        <button class="btn-dark add-to-cart" data-name="Signature Burger" data-price="13.90">Order</button>
+      </div>
+
+      <div class="mini-card">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500&q=80" alt="Margherita Pizza">
+        <h4>Margherita Pizza</h4>
+        <p>Fresh basil, mozzarella &amp; tomato</p>
+        <div class="food-meta">
+          <span class="price">$14.90</span>
+          <span class="stars">★★★★☆</span>
+        </div>
+        <button class="btn-dark add-to-cart" data-name="Margherita Pizza" data-price="14.90">Order</button>
+      </div>
+
+      <div class="mini-card">
+        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=500&q=80" alt="Chocolate Cake">
+        <h4>Chocolate Cake</h4>
+        <p>Molten centre, gold-dusted</p>
+        <div class="food-meta">
+          <span class="price">$8.50</span>
+          <span class="stars">★★★★★</span>
+        </div>
+        <button class="btn-dark add-to-cart" data-name="Chocolate Cake" data-price="8.50">Order</button>
+      </div>
+
+      <div class="mini-card">
+        <img src="https://images.unsplash.com/photo-1546793665-c74683f339c1?w=500&q=80" alt="Garden Salad">
+        <h4>Garden Salad</h4>
+        <p>Crisp greens &amp; grilled chicken</p>
+        <div class="food-meta">
+          <span class="price">$10.90</span>
+          <span class="stars">★★★★★</span>
+        </div>
+        <button class="btn-dark add-to-cart" data-name="Garden Salad" data-price="10.90">Order</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     GALLERY SECTION (#gallery anchor target)
+     ========================================================= -->
+<section class="gallery" id="gallery">
+  <div class="container">
+
+    <div class="section-head">
+      <span class="eyebrow"><i class="fas fa-camera"></i> Moments</span>
+      <h2>Our <span class="accent">Gallery</span></h2>
+      <p>A taste of what's cooking at Fresh Food.</p>
+    </div>
+
+    <div class="gallery-grid">
+
+      <!-- Row 1 -->
+      <div class="g-item tall">
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=80" alt="Burger">
+      </div>
+      <div class="g-item">
+        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=500&q=80" alt="Cake">
+      </div>
+      <div class="g-item">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500&q=80" alt="Pizza">
+      </div>
+      <div class="g-item tall">
+        <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=600&q=80" alt="Pasta">
+      </div>
+
+      <!-- Row 2 -->
+      <div class="g-item">
+        <img src="https://images.unsplash.com/photo-1598103442097-8b74394b95c6?w=500&q=80" alt="Chicken">
+      </div>
+      <div class="g-item tall">
+        <img src="https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?w=600&q=80" alt="Grilled Chicken">
+      </div>
+      <div class="g-item">
+        <img src="https://images.unsplash.com/photo-1546793665-c74683f339c1?w=500&q=80" alt="Salad">
+      </div>
+      <div class="g-item">
+        <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=500&q=80" alt="Juice">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     REVIEWS SECTION
+     ========================================================= -->
+<section class="reviews">
+  <div class="container">
+
+    <div class="section-head">
+      <span class="eyebrow"><i class="fas fa-quote-left"></i> Testimonials</span>
+      <h2>Customer <span class="accent">Reviews</span></h2>
+      <p>Real words from real food lovers.</p>
+    </div>
+
+    <div class="review-grid">
+
+      <div class="review-card">
+        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Emily">
+        <h4>Emily Rodriguez</h4>
+        <span class="stars">★★★★★</span>
+        <p>"Best burger I've had in years. Ingredients taste incredibly fresh and delivery was super fast!"</p>
+      </div>
+
+      <div class="review-card">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="James">
+        <h4>James Kim</h4>
+        <span class="stars">★★★★★</span>
+        <p>"The pasta is divine. You can tell everything is made fresh. My new favourite spot for dinner."</p>
+      </div>
+
+      <div class="review-card">
+        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Sophia">
+        <h4>Sophia Martinez</h4>
+        <span class="stars">★★★★★</span>
+        <p>"Beautiful atmosphere, friendly team, incredible food. The chocolate dessert is a must-try!"</p>
+      </div>
+
+      <div class="review-card">
+        <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Daniel">
+        <h4>Daniel Lee</h4>
+        <span class="stars">★★★★★</span>
+        <p>"Grilled chicken &amp; rice — perfect portions, perfect flavour. Ordering again this week!"</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     FOOTER
+     ========================================================= -->
+<footer class="footer">
+  <div class="container footer-grid">
+
+    <div class="footer-col brand-col">
+      <a href="index.html" class="nav-brand">
+        <i class="fas fa-utensils"></i>
+        <span>Fresh<em>Food</em></span>
+      </a>
+      <p>Fresh ingredients, fast delivery, unforgettable flavour.</p>
+    </div>
+
+    <div class="footer-col">
+      <h5>Location</h5>
+      <ul>
+        <li><i class="fas fa-map-marker-alt"></i> GRA</li>
+        <li>Off Sapele Road</li>
+        <li>Benin City, Edo state</li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h5>Quick Links</h5>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="team.html">Team</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <ul>
+        <li><i class="fas fa-phone"></i> +234-807 413 1579</li>
+        <li><i class="fas fa-envelope"></i> osaherumwenigbinigie@gmail.com</li>
+        <li><i class="fas fa-clock"></i> 10:00 – 6:00 daily</li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h5>Our Service</h5>
+      <ul>
+        <li>Dine In</li>
+        <li>Takeaway</li>
+        <li>Delivery</li>
+        <li>Catering</li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h5>Follow Us</h5>
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container">
+      <p>© 2026 Fresh Food. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Toast notification for cart -->
+<div class="toast" id="toast">
+  <i class="fas fa-check-circle"></i>
+  <span id="toastMsg">Added to cart</span>
+</div>
+
+<!-- Cart side panel -->
+<aside class="cart-panel" id="cartPanel">
+  <div class="cart-header">
+    <h3>Your Cart</h3>
+    <button id="closeCart"><i class="fas fa-times"></i></button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <p class="cart-empty">Your cart is empty.</p>
+  </div>
+  <div class="cart-footer">
+    <div class="cart-total">
+      <span>Total</span>
+      <strong id="cartTotal">$0.00</strong>
+    </div>
+    <button class="btn-gold btn-full" id="checkoutBtn">Checkout</button>
+  </div>
+</aside>
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<!-- =========================================================
+     SEARCH OVERLAY
+     ========================================================= -->
+<div class="search-overlay" id="searchOverlay">
+  <div class="search-box">
+    <div class="search-header">
+      <i class="fas fa-search"></i>
+      <input type="text" id="searchInput" placeholder="Search dishes, drinks, desserts…" autocomplete="off">
+      <button id="closeSearch" aria-label="Close search"><i class="fas fa-times"></i></button>
+    </div>
+
+    <div class="search-results" id="searchResults">
+      <p class="search-empty">Start typing to search our menu…</p>
+    </div>
+  </div>
+</div>
+<!-- =========================================================
+     CART PANEL
+     ========================================================= -->
+<aside class="cart-panel" id="cartPanel">
+  <div class="cart-header">
+    <h3>Your Cart</h3>
+    <button id="closeCart" aria-label="Close cart"><i class="fas fa-times"></i></button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <p class="cart-empty">Your cart is empty.</p>
+  </div>
+  <div class="cart-footer">
+    <div class="cart-total">
+      <span>Total</span>
+      <strong id="cartTotal">$0.00</strong>
+    </div>
+    <button class="btn-gold btn-full" id="checkoutBtn">
+      Checkout <i class="fas fa-arrow-right"></i>
+    </button>
+  </div>
+</aside>
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<!-- =========================================================
+     SEARCH OVERLAY
+     ========================================================= -->
+<div class="search-overlay" id="searchOverlay">
+  <div class="search-box">
+    <div class="search-header">
+      <i class="fas fa-search"></i>
+      <input type="text" id="searchInput" placeholder="Search dishes, drinks, desserts…" autocomplete="off">
+      <button id="closeSearch" aria-label="Close search"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="search-results" id="searchResults">
+      <p class="search-empty">Start typing to search our menu…</p>
+    </div>
+  </div>
+</div>
+
+<!-- =========================================================
+     PROFILE PANEL
+     ========================================================= -->
+<aside class="profile-panel" id="profilePanel">
+  <div class="profile-header">
+    <h3>My Account</h3>
+    <button id="closeProfile" aria-label="Close profile"><i class="fas fa-times"></i></button>
+  </div>
+
+  <div class="profile-body">
+
+    <!-- Sign-in view -->
+    <div id="profileSignedOut">
+      <div class="profile-avatar-empty"><i class="fas fa-user"></i></div>
+      <h4>Welcome to Fresh Food</h4>
+      <p>Sign in to save your favourites and track orders.</p>
+
+      <form class="profile-form" id="profileForm" novalidate>
+        <div class="form-group">
+          <label for="profileName">Full Name</label>
+          <input type="text" id="profileName" placeholder="John Doe" required>
+        </div>
+        <div class="form-group">
+          <label for="profileEmail">Email</label>
+          <input type="email" id="profileEmail" placeholder="john@example.com" required>
+        </div>
+        <button type="submit" class="btn-gold btn-full">
+          Sign In <i class="fas fa-arrow-right"></i>
+        </button>
+      </form>
+    </div>
+
+    <!-- Signed-in view -->
+    <div id="profileSignedIn" style="display:none;">
+      <div class="profile-avatar">
+        <img id="profileAvatar" src="https://api.dicebear.com/6.x/initials/svg?seed=User" alt="Avatar">
+      </div>
+      <h4 id="profileDisplayName">John Doe</h4>
+      <p id="profileDisplayEmail" class="profile-email">john@example.com</p>
+
+      <div class="profile-stats">
+        <div><strong id="profileOrders">0</strong><span>Orders</span></div>
+        <div><strong id="profileFavs">0</strong><span>Favourites</span></div>
+      </div>
+
+      <button class="btn-dark btn-full" id="profileSignOut">
+        <i class="fas fa-sign-out-alt"></i> Sign Out
+      </button>
+    </div>
+
+  </div>
+</aside>
+<div class="profile-overlay" id="profileOverlay"></div>
+
+
+<!-- Main script -->
+<script src="main.js"></script>
+</body>
+</html>
